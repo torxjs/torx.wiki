@@ -19,7 +19,7 @@ The settings:
 Compiles a Torx string and returns a function.
 
 ### getView(filePath: string, callback: function)
-Returns a view.
+Returns a string from the file.
 
 ### renderView(url: string, data: object, callback: function)
 Generates a file that includes the defined layout.
