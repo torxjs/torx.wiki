@@ -1,6 +1,4 @@
-# Command Line Interface
-
-## Compile
+# Compile
 
 There are a few ways to compile this file.
 
@@ -8,7 +6,7 @@ There are a few ways to compile this file.
 -  Using a semantic file name.
 -  Providing an output file name.
 
-### File Extension
+## File Extension
 
 For this example, create a torx file named `index.torx`.
 To set the output file extension, just provide it using this format:
@@ -23,7 +21,7 @@ torx index.torx html
 
 This will create `index.html` in the same directory as `index.torx`.
 
-### Semantic File Name
+## Semantic File Name
 
 An alternative method is to name each file with the desired output.
 For example `update.sql.torx`.
@@ -38,9 +36,9 @@ torx update.sql.torx
 
 This will omit the `.torx` extension and create `update.sql`
 
-### Out File Path
+## Explicit File Path
 
-To explicitly set the output file, provide the full path:
+To specify the output file, provide the full path:
 
 > torx [filename] [output]
 
@@ -52,7 +50,7 @@ torx src/data.torx bin/data.json
 
 This will create `data.json` in the bin folder.
 
-## Version
+# Version
 
 To get the installed version of Torx:
 
