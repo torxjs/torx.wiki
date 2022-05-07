@@ -1,6 +1,6 @@
 # Compile
 
-There are a few ways to compile this file.
+There are a few ways to compile a Torx file.
 
 -  Providing the output file extension.
 -  Using a semantic file name.
