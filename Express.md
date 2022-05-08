@@ -1,5 +1,3 @@
-# Express
-
 This example demonstrates how to use Torx as a template engine in [Express](https://expressjs.com/).
 
 Node server example **app.js**
