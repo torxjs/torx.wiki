@@ -1,68 +1,81 @@
-## Syntax Overview
-* Code Blocks
-* Implicit Expressions
-* Explicit Expressions
-* Conditionals
-* Functions
-* Loops
-* Comments
-* Escaping
-
 ## Code Blocks
-Pure JavaScript is contained inside a code block:
+
+TypeScript is contained inside a code block:
+
 ```html
-@{
-    var name = "Basic"
-}
+@{ const appName = "My Store" }
 ```
 
 ## Implicit Expressions
+
 Output encoded strings to HTML:
+
 ```html
-<title>@name Title</title>
+<title>@appName</title>
 ```
 
 ## Explicit Expressions
+
 Output encoded strings within parentheses:
+
 ```html
-<title>@(name + ' Title')</title>
+<p>Total: @(price + tax)</p>
 ```
 
-## Conditionals
-JavaScript can be written before the first tag:
+## Conditions
+
+Surround code with a condition
+
 ```html
-@if(typeof name === 'string') {
-    name = 'Creative'
-    <h1>@name Header</h1>
+@if (cartItems.length > 0) {
+    <p>You have @cartItems.length items in your cart.</p>
 }
 ```
 
 ## Functions
-Create helpers or JavaScript functions:
+
+Create helper functions
+
 ```html
-@function button(label, className) {
-    <button class="@className">@label</button>
+@function button(label: string) {
+    <button>@label</button>
 }
-...
-<div>
-    @button('Accept', 'accept-button')
-</div>
+<div>@button('Accept')</div>
 ```
 
 ## Loops
-Loop HTML like JavaScript:
+
+Iterate values 
+
 ```html
 <ul>
-    @for(item of list) {
+    @for (item of list) {
         <li>@item</li>
     }
 </ul>
 ```
 
 ## Comments
-Anything inside Torx comments are removed by the server:
+
+Torx supports single or multiline comments
+
+
+```html
+<head>
+    @{
+        @/ This comments work anywhere
+        const header = title.toUppercase();
+    }
+</head>
+<body>
+    @/ <h1>This line will not be rendered.</h1>
+</body>
+```
+
 ```html
 <body>
-    @* Multline comment *@
+    @*
+        This is a multiline comment
+    *@
 </body>
 ```
