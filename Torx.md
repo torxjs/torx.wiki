@@ -1,5 +1,3 @@
-# Torx
-
 Torx is the TypeScript template engine for Node.
 
 ## Installation
