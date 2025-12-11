@@ -63,7 +63,7 @@ Torx supports single or multiline comments
 ```html
 <head>
     @{
-        @/ This comments work anywhere
+        @/ Single line comments work anywhere
         const header = title.toUppercase();
     }
 </head>
