@@ -1,5 +1,4 @@
 
-&nbsp;
 
 <img src="https://github.com/user-attachments/assets/68b608ac-bed7-4438-b3aa-864f4c0d92c0" alt="Torx logo" width="120" />
 
