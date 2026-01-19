@@ -2,7 +2,7 @@
 
 The TypeScript template engine for Node.
 
-Download the [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=slulego.torx) for syntax highlighting and snippets.
+Download the [Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=slulego.torx) for formatting, syntax highlighting, and snippets.
 
 ## Installation
 
